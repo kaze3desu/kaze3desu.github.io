@@ -51,11 +51,13 @@
 <section class="tile t-now">
   <div class="t-h"><h3>ハイライト</h3></div>
   {% assign talks = site.data.outputs | first %}
+  {% assign press = site.data.outputs[1] %}
+  {% assign talks_total = talks.items | size | plus: press.items.size %}
   {% assign articles = site.data.outputs | last %}
   <div class="stat-grid">
     <div class="stat"><div class="num">{{ 'now' | date: '%Y' | minus: site.data.stats.career_start }}<span>年</span></div><div class="lb">情シス・IT歴</div></div>
     <div class="stat"><div class="num">{{ articles.items | size }}<span>本</span></div><div class="lb">記事</div></div>
-    <div class="stat"><div class="num">{{ talks.items | size }}<span>件</span></div><div class="lb">登壇・取材</div></div>
+    <div class="stat"><div class="num">{{ talks_total }}<span>件</span></div><div class="lb">登壇・取材</div></div>
     <div class="stat"><div class="num">{{ site.data.sidework | size }}<span>社</span></div><div class="lb">業務委託</div></div>
   </div>
 </section>
