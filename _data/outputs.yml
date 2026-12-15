@@ -1,29 +1,31 @@
 # 新しいアウトプットは各セクションの先頭に追加するだけ。件数は自動集計されます。
 # 注意: タイトルは必ず "ダブルクォート" で囲むこと（# を含むタイトルが途中で切れるのを防ぐため）
-- section: 登壇・取材
+- section: 登壇
   items:
     - title: "大情スシ勉強会2027春 ～矛と盾。情シスの握り方～（企画・運営・司会進行）"
       url: https://kickflow.com/daijosushi2027spring
-    - title: "NHK「情報漏えいリスク回避へ対策は？「個人情報持たない」企業も」（情スシ勉強会の取材）"
-      url: https://news.web.nhk/newsweb/na/nd-20261106de71407
     - title: "情シス界隈の旬のネタを追う「情スシ勉強会」第1回 〜AI のセキュリティ、どこまでやってる?〜（企画・運営・司会）"
       url: https://admina.moneyforward.com/jp/seminar/261105
     - title: "現場の情シスに聞く「Claude Team」活用のリアル"
       url: https://service.dxer.co.jp/20260527webinar
-    - title: "AIと爆速で駆け抜ける。理想のゼロトラスト構築を、家族との時間も大切にしながら【リレー記事vol.20 コーポレートIT・kazeさん】"
-      url: https://note.com/kickflow/n/nf02dfe59f0b5
     - title: "セキュリティ担当者向けメンバー限定イベント「セキュアスカイ What's Up」第6回 福岡"
       url: https://prtimes.jp/main/html/rd/p/000000086.000073493.html
-    - title: "株式会社ROUTE06 お客様の声 セキュリオ"
-      url: https://www.lrm.jp/seculio/voice/route06/
     - title: "Jamf Nation Live Tokyo 2024"
       url: https://www.jamf.com/ja/lp/jnl-tokyo-2024-presentations/
-    - title: "GitHub － ユーザー事例 － ROUTE06様"
-      url: https://www.macnica.co.jp/business/dx/manufacturers/github/case_route06.html
     - title: "情シスSlack4周年・BTAJP1周年記念イベント #BTAJP #BTCONJP"
       url: https://corp-engr.connpass.com/event/274770/
     - title: "情シス転職ミートアップ 第6回 x ジョーシス ラーニング"
       url: https://corp-engr.connpass.com/event/260351/
+- section: 取材・掲載
+  items:
+    - title: "NHK「情報漏えいリスク回避へ対策は？「個人情報持たない」企業も」（情スシ勉強会の取材）"
+      url: https://news.web.nhk/newsweb/na/nd-20261106de71407
+    - title: "AIと爆速で駆け抜ける。理想のゼロトラスト構築を、家族との時間も大切にしながら【リレー記事vol.20 コーポレートIT・kazeさん】"
+      url: https://note.com/kickflow/n/nf02dfe59f0b5
+    - title: "株式会社ROUTE06 お客様の声 セキュリオ"
+      url: https://www.lrm.jp/seculio/voice/route06/
+    - title: "GitHub － ユーザー事例 － ROUTE06様"
+      url: https://www.macnica.co.jp/business/dx/manufacturers/github/case_route06.html
 - section: アドベントカレンダー
   items:
     - title: "corp-engr 情シスSlack（コーポレートエンジニア x 情シス）#1 Advent Calendar 2025"
